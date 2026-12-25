@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "title": "CommCare Bulk Backup Template",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Python template for a scheduled backup of a CommCare HQ project space through its API. It saves forms, cases, users and locations as JSON, CSV and Excel, packs each run into an encrypted archive, applies a retention period and runs as a non-root systemd service. Includes fictional API responses for offline testing; holds no project names, accounts, keys or records.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "CommCare",
+    "data backup",
+    "data protection",
+    "Python",
+    "humanitarian data"
+  ]
+}
