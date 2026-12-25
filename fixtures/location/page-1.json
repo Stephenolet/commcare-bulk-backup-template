@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "limit": 100,
+  "offset": 0,
+  "next": null,
+  "total_count": null
+ },
+ "objects": [
+  {
+   "location_id": "loc-A",
+   "name": "Site A",
+   "location_type": "site",
+   "parent": null
+  },
+  {
+   "location_id": "loc-B",
+   "name": "Site B",
+   "location_type": "site",
+   "parent": null
+  }
+ ]
+}
