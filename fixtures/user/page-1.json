@@ -1,0 +1,31 @@
+{
+ "meta": {
+  "limit": 100,
+  "offset": 0,
+  "next": null,
+  "total_count": null
+ },
+ "objects": [
+  {
+   "id": "user-01",
+   "username": "worker01",
+   "first_name": "Field",
+   "last_name": "Worker 01",
+   "is_active": true
+  },
+  {
+   "id": "user-02",
+   "username": "worker02",
+   "first_name": "Field",
+   "last_name": "Worker 02",
+   "is_active": true
+  },
+  {
+   "id": "user-03",
+   "username": "worker03",
+   "first_name": "Field",
+   "last_name": "Worker 03",
+   "is_active": true
+  }
+ ]
+}
