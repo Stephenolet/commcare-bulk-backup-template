@@ -1,0 +1,50 @@
+{
+ "meta": {
+  "limit": 100,
+  "offset": 0,
+  "next": null,
+  "total_count": null
+ },
+ "objects": [
+  {
+   "case_id": "case-001",
+   "case_type": "household",
+   "closed": false,
+   "properties": {
+    "case_name": "Household 001",
+    "site": "Site B",
+    "members": 2
+   }
+  },
+  {
+   "case_id": "case-002",
+   "case_type": "household",
+   "closed": false,
+   "properties": {
+    "case_name": "Household 002",
+    "site": "Site A",
+    "members": 4
+   }
+  },
+  {
+   "case_id": "case-003",
+   "case_type": "household",
+   "closed": false,
+   "properties": {
+    "case_name": "Household 003",
+    "site": "Site B",
+    "members": 6
+   }
+  },
+  {
+   "case_id": "case-004",
+   "case_type": "household",
+   "closed": true,
+   "properties": {
+    "case_name": "Household 004",
+    "site": "Site A",
+    "members": 8
+   }
+  }
+ ]
+}
